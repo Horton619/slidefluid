@@ -22,8 +22,18 @@
     ],
     "mac": {
       "target": [
-        { "target": "dmg", "arch": ["arm64"] },
-        { "target": "zip", "arch": ["arm64"] }
+        {
+          "target": "dmg",
+          "arch": [
+            "arm64"
+          ]
+        },
+        {
+          "target": "zip",
+          "arch": [
+            "arm64"
+          ]
+        }
       ],
       "icon": "assets/icons/icon.icns",
       "category": "public.app-category.productivity",
@@ -31,13 +41,32 @@
       "gatekeeperAssess": false,
       "entitlements": "build/entitlements.mac.plist",
       "entitlementsInherit": "build/entitlements.mac.plist",
-      "notarize": {
-        "teamId": "L5KZ5KGKXC"
-      },
+      "notarize": true,
       "extraResources": [
         {
           "from": "backend/dist/slidefluid_convert",
           "to": "backend/slidefluid_convert"
+        }
+      ]
+    },
+    "dmg": {
+      "background": "build/dmg-bg.png",
+      "iconSize": 100,
+      "window": {
+        "width": 540,
+        "height": 480
+      },
+      "contents": [
+        {
+          "x": 175,
+          "y": 245,
+          "type": "file"
+        },
+        {
+          "x": 385,
+          "y": 245,
+          "type": "link",
+          "path": "/Applications"
         }
       ]
     },
@@ -79,7 +108,7 @@
   },
   "devDependencies": {
     "electron": "^31.7.7",
-    "electron-builder": "^24.0.0"
+    "electron-builder": "^26.15.3"
   },
   "dependencies": {
     "electron-updater": "^6.8.3"
