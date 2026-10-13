@@ -476,6 +476,12 @@ function createWindow() {
 
   mainWindow.loadFile(path.join(__dirname, 'renderer', 'index.html'));
 
+  // target="_blank" links would otherwise open a bare Electron window; send web links to the default browser.
+  mainWindow.webContents.setWindowOpenHandler(({ url }) => {
+    if (/^https?:\/\//.test(url)) shell.openExternal(url);
+    return { action: 'deny' };
+  });
+
   // Open DevTools in dev mode
   if (!app.isPackaged) {
     mainWindow.webContents.openDevTools({ mode: 'detach' });

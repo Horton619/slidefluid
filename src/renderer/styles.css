@@ -1285,6 +1285,18 @@ main {
   margin-top: -4px;
 }
 
+.settings-hint-link {
+  margin-top: 10px;
+  padding-bottom: 0;
+}
+
+.settings-hint-link a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.settings-hint-link a:hover { text-decoration: underline; }
+
 /* ---------------------------------------------------------------------------
    Update status line (Diagnostics tab)
 --------------------------------------------------------------------------- */
