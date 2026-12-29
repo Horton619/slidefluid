@@ -13,7 +13,7 @@
   --accent-dim2:  rgba(61, 255, 204, 0.22);
   --text:         #DDE2F0;
   --text-dim:     #8A9BBF;
-  --text-muted:   #4A5878;
+  --text-muted:   #7484A6;
   --error:        #FF5A5F;
   --warning:      #FFB547;
   --radius:       6px;
@@ -91,7 +91,8 @@ header {
   font-weight: 500;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: #1E5A4a;
+  color: var(--accent);
+  opacity: 0.65;
   line-height: 1;
 }
 
@@ -344,7 +345,7 @@ main {
   text-transform: uppercase;
   flex-shrink: 0;
 }
-.qi-badge.status-loading    { background: rgba(74,88,120,0.25);    color: var(--text-muted); }
+.qi-badge.status-loading    { background: rgba(74,88,120,0.25);    color: var(--text-dim); }
 .qi-badge.status-waiting    { background: rgba(138,155,191,0.12);  color: var(--text-dim); }
 .qi-badge.status-converting { background: rgba(61,255,204,0.12);   color: var(--accent); }
 .qi-badge.status-done       { background: rgba(61,255,204,0.12);   color: var(--accent); }
@@ -1422,7 +1423,7 @@ main {
   --accent-dim2:  rgba(85, 205, 252, 0.22);
   --text:         #F0F0F8;
   --text-dim:     #9494B8;
-  --text-muted:   #50506A;
+  --text-muted:   #8080A1;
   --error:        #FF5A5F;
   --warning:      #F7A8B8;
 }
@@ -1558,7 +1559,7 @@ main {
 
 .overflow-slide-preview {
   font-size: 11px;
-  color: #667788;
+  color: var(--text-muted);
   padding: 0 12px 6px;
   white-space: nowrap;
   overflow: hidden;
@@ -1976,7 +1977,7 @@ main {
 }
 
 .break-picker-line.slide-b {
-  color: #667788;
+  color: var(--text-muted);
 }
 
 .break-picker-divider {

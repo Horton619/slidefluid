@@ -580,7 +580,7 @@ function _buildOverflowRow(item, slide) {
   row.dataset.slideIndex = slide.slide_index;
 
   row.innerHTML = `
-    <div class="overflow-slide-heading">${escHtml(heading)} <span style="color:#667788;font-weight:400;font-size:10px">— ${escHtml(item.name)}</span></div>
+    <div class="overflow-slide-heading">${escHtml(heading)} <span style="color:var(--text-muted);font-weight:400;font-size:10px">— ${escHtml(item.name)}</span></div>
     <div class="overflow-slide-preview">${escHtml(preview)}</div>
     <div class="overflow-slide-options">
       <button class="overflow-opt-btn active" data-mode="midpoint">Split at midpoint</button>
@@ -1731,7 +1731,7 @@ function _drawPreviewPlaceholder(ctx, W, H, item) {
   ctx.strokeStyle = '#1E2840';
   ctx.lineWidth = 1;
   ctx.strokeRect(0.5, 0.5, W - 1, H - 1);
-  ctx.fillStyle = '#4A5878';
+  ctx.fillStyle = '#7484A6';
   ctx.font = '12px system-ui';
   ctx.textAlign = 'center';
   ctx.textBaseline = 'middle';
